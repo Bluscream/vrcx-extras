@@ -28,7 +28,7 @@
         "confusables": "^1.1.1",
         "cors": "^2.8.6",
         "express": "^5.2.1",
-        "lucide-react": "^0.475.0",
+        "lucide-react": "^0.577.0",
         "react": "^19.0.0",
         "react-dom": "^19.0.0",
         "react-router": "^8.5.1",
